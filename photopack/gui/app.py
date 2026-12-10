@@ -1038,6 +1038,9 @@ class MainWindow(QMainWindow):
     def _about(self):
         QMessageBox.about(self, "О программе",
                           f"<b>PhotoPack {__version__}</b><br>Фото товаров для сайта: размеры, форматы, контроль веса."
+                          f"<br><br>Автор: Роман Михальчук, <a href='https://seo-drift.ru/'>SEO Drift</a>"
+                          f"<br>Telegram: <a href='https://t.me/seo_drift'>@seo_drift</a>"
+                          f"<br>Новые версии: <a href='https://github.com/seo-drift/photopack/releases/latest'>GitHub</a>"
                           f"<br><br>Настройки и логи: {html_escape(str(applog.APP_DIR))}")
 
     def _save_report(self):

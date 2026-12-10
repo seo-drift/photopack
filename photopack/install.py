@@ -18,7 +18,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from . import __version__
+from . import __publisher__, __version__
 
 APP_NAME = "PhotoPack"
 EXE_NAME = "PhotoPack.exe"
@@ -82,7 +82,7 @@ def _register(target_dir: Path) -> None:
     exe = target_dir / EXE_NAME
     with winreg.CreateKey(winreg.HKEY_CURRENT_USER, UNINSTALL_KEY) as k:
         for name, val in (("DisplayName", APP_NAME), ("DisplayVersion", __version__),
-                          ("Publisher", APP_NAME), ("DisplayIcon", f"{exe},0"),
+                          ("Publisher", __publisher__), ("URLInfoAbout", "https://seo-drift.ru/"), ("DisplayIcon", f"{exe},0"),
                           ("InstallLocation", str(target_dir)),
                           ("UninstallString", f'"{exe}" --uninstall')):
             winreg.SetValueEx(k, name, 0, winreg.REG_SZ, val)

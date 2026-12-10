@@ -1,13 +1,15 @@
-# PhotoPack 1.3.1: фото товаров для сайта — размеры, форматы, вес
+# PhotoPack 1.3.2: фото товаров для сайта — размеры, форматы, вес
+
+Бесплатная программа для Windows от [SEO Drift](https://seo-drift.ru/). Автор — Роман Михальчук, Telegram: [@seo_drift](https://t.me/seo_drift).
 
 Пакетная подготовка фото товаров: размеры под каталог, карточку товара, миниатюры, зум и соцсети, форматы WebP, AVIF и JPEG, контроль веса. Проект описан в [DESIGN.md](DESIGN.md). Пример результата лежит в [sample_output/](sample_output/).
 
 ![Одно фото превращается в 17 картинок для сайта](docs/cover.png)
 
 ## Для пользователя: программа без Python
-**Установщик** — [`PhotoPack_Setup_1.3.1.exe`](https://github.com/RomanMichalchuk/photopack/releases/download/v1.3.1/PhotoPack_Setup_1.3.1.exe) (31 МБ). Обычный мастер установки на русском. Права администратора не нужны: программа ставится для текущего пользователя в `%LOCALAPPDATA%\Programs\PhotoPack`. Ярлык на рабочем столе и пункт «Отправить → PhotoPack» включаются галочками в мастере. Удаление — через «Параметры → Приложения». Для тихой установки силами администратора: `PhotoPack_Setup_1.3.1.exe /VERYSILENT /TASKS="desktop,sendto"`.
+**Установщик** — [`PhotoPack_Setup_1.3.2.exe`](https://github.com/seo-drift/photopack/releases/download/v1.3.2/PhotoPack_Setup_1.3.2.exe) (31 МБ). Обычный мастер установки на русском. Права администратора не нужны: программа ставится для текущего пользователя в `%LOCALAPPDATA%\Programs\PhotoPack`. Ярлык на рабочем столе и пункт «Отправить → PhotoPack» включаются галочками в мастере. Удаление — через «Параметры → Приложения». Для тихой установки силами администратора: `PhotoPack_Setup_1.3.2.exe /VERYSILENT /TASKS="desktop,sendto"`.
 
-**Портативная версия** — [`PhotoPack_1.3.1_portable.zip`](https://github.com/RomanMichalchuk/photopack/releases/download/v1.3.1/PhotoPack_1.3.1_portable.zip) (45 МБ). Распакуйте и запустите `PhotoPack.exe`. Не нужны ни установка, ни права администратора, ни интернет.
+**Портативная версия** — [`PhotoPack_1.3.2_portable.zip`](https://github.com/seo-drift/photopack/releases/download/v1.3.2/PhotoPack_1.3.2_portable.zip) (45 МБ). Распакуйте и запустите `PhotoPack.exe`. Не нужны ни установка, ни права администратора, ни интернет.
 
 **Предупреждение Windows при первом запуске.** У программы нет платной цифровой подписи, поэтому SmartScreen может показать синее окно «Система Windows защитила ваш компьютер». Нажмите «Подробнее» → «Выполнить в любом случае». Контрольные суммы SHA-256 указаны на странице релиза.
 
@@ -63,6 +65,10 @@ powershell -ExecutionPolicy Bypass -File packaging\build.ps1
 5. На экране «Готово»: «Открыть папку», «Что где лежит», «Отчёт», «Код для сайта», «Показать ZIP», «Повторить ошибочные» или «Доделать оставшиеся».
 
 Последние настройки запоминаются в `%APPDATA%\PhotoPack\settings.json`.
+
+## Новое в 1.3.2
+
+Обработка фото не менялась. В окне «О программе», свойствах файла и установщике указан автор, там же ссылка на новые версии.
 
 ## Новое в 1.3.1
 
@@ -234,3 +240,10 @@ PhotoPack_18-11_1530.zip  ← если включено «Упаковать в 
 - `"disabled": true` у типа — не делать его, но оставить в профиле.
 
 Запуск: `-p мой.photopack` в командной строке или «Свой профиль» → «Загрузить профиль…» в окне.
+
+## Автор
+Роман Михальчук — линкбилдер, SEO- и GEO-специалист, автор SEO Drift.
+- Сайт: https://seo-drift.ru/
+- Telegram: https://t.me/seo_drift
+
+Вопросы и пожелания пишите в [Issues](https://github.com/seo-drift/photopack/issues) или в Telegram.

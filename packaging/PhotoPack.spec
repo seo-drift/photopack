@@ -34,7 +34,8 @@ def version_info(desc, name):
     return VSVersionInfo(
         ffi=FixedFileInfo(filevers=nums, prodvers=nums),
         kids=[StringFileInfo([StringTable("041904B0", [
-            StringStruct("CompanyName", "PhotoPack"),
+            StringStruct("CompanyName", "SEO Drift"),
+            StringStruct("LegalCopyright", "Автор: Роман Михальчук (SEO Drift)"),
             StringStruct("FileDescription", desc),
             StringStruct("FileVersion", VERSION),
             StringStruct("InternalName", name),
