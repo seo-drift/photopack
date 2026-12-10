@@ -1,0 +1,201 @@
+{
+  "title": "Сайт: каталог и карточка товара",
+  "mode": "smart",
+  "description": "Набор ширин под srcset для мобильных и ПК: каталог, страница товара, миниатюры, зум, соцсети.",
+  "layout": "by_product",
+  "naming": "{name}_{variant}_{w}",
+  "url_prefix": "/images/products/",
+  "variants": [
+    {
+      "title": "каталог",
+      "widths": [
+        320,
+        480,
+        640,
+        960
+      ],
+      "aspect": "1:1",
+      "fit": "contain",
+      "padding": 0.0,
+      "background": "#ffffff",
+      "trim": false,
+      "trim_threshold": 12,
+      "formats": [
+        "webp"
+      ],
+      "max_kb": 90,
+      "sharpen": "strong",
+      "usage": "Карточка товара в списке: каталог, категория, поиск. Квадрат на белом фоне, товар по центру.",
+      "sizes": "(max-width: 767px) 50vw, (max-width: 1199px) 33vw, 300px",
+      "crop_focus": "center",
+      "watermark": false,
+      "upscale": 0,
+      "code": "picture",
+      "key": "catalog"
+    },
+    {
+      "title": "товар",
+      "widths": [
+        640,
+        960,
+        1280,
+        1600
+      ],
+      "aspect": null,
+      "fit": "none",
+      "padding": 0.0,
+      "background": "#ffffff",
+      "trim": false,
+      "trim_threshold": 12,
+      "formats": [
+        "webp",
+        "jpeg"
+      ],
+      "max_kb": 150,
+      "sharpen": true,
+      "usage": "Главное фото и галерея на странице товара. Пропорции исходника.",
+      "sizes": "(max-width: 767px) 100vw, 50vw",
+      "crop_focus": "center",
+      "watermark": true,
+      "upscale": 0,
+      "code": "picture",
+      "key": "product"
+    },
+    {
+      "title": "миниатюры",
+      "widths": [
+        120,
+        240
+      ],
+      "aspect": "1:1",
+      "fit": "contain",
+      "padding": 0.0,
+      "background": "#ffffff",
+      "trim": false,
+      "trim_threshold": 12,
+      "formats": [
+        "webp"
+      ],
+      "max_kb": 15,
+      "sharpen": true,
+      "usage": "Маленькие превью под главным фото — переключатель галереи.",
+      "sizes": "80px",
+      "crop_focus": "center",
+      "watermark": false,
+      "upscale": 0,
+      "code": "picture",
+      "key": "thumb"
+    },
+    {
+      "title": "зум",
+      "widths": [
+        2000
+      ],
+      "aspect": null,
+      "fit": "none",
+      "padding": 0.0,
+      "background": "#ffffff",
+      "trim": false,
+      "trim_threshold": 12,
+      "formats": [
+        "webp",
+        "jpeg"
+      ],
+      "max_kb": 400,
+      "sharpen": false,
+      "usage": "Увеличение по клику и полноэкранный просмотр.",
+      "sizes": "100vw",
+      "crop_focus": "center",
+      "watermark": true,
+      "upscale": 0,
+      "code": "link",
+      "key": "zoom"
+    },
+    {
+      "title": "соцсети",
+      "widths": [
+        1200
+      ],
+      "aspect": "1200:630",
+      "fit": "contain",
+      "padding": 0.0,
+      "background": "#ffffff",
+      "trim": false,
+      "trim_threshold": 12,
+      "formats": [
+        "jpeg"
+      ],
+      "max_kb": 200,
+      "sharpen": true,
+      "usage": "Превью ссылки в соцсетях и мессенджерах (og:image), 1200×630.",
+      "sizes": "100vw",
+      "crop_focus": "center",
+      "watermark": false,
+      "upscale": 0,
+      "code": "meta",
+      "key": "og"
+    }
+  ],
+  "level": "balance",
+  "folders": "key",
+  "locked": false,
+  "reports": {
+    "csv": true,
+    "html": true,
+    "code": true,
+    "readme": true
+  },
+  "watermark": {
+    "image": null,
+    "text": "",
+    "position": "bottom-right",
+    "opacity": 0.4,
+    "size": 0.22,
+    "margin": 0.03,
+    "min_width": 400
+  },
+  "quality_levels": {
+    "light": {
+      "webp": 70,
+      "jpeg": 74,
+      "avif": 45,
+      "target": 33
+    },
+    "economy": {
+      "webp": 75,
+      "jpeg": 78,
+      "avif": 50,
+      "target": 34.5
+    },
+    "balance": {
+      "webp": 80,
+      "jpeg": 82,
+      "avif": 55,
+      "target": 36
+    },
+    "high": {
+      "webp": 84,
+      "jpeg": 86,
+      "avif": 62,
+      "target": 38
+    },
+    "quality": {
+      "webp": 88,
+      "jpeg": 90,
+      "avif": 68,
+      "target": 40
+    },
+    "lossless": {
+      "webp": 95,
+      "jpeg": 95,
+      "avif": 90,
+      "target": 42,
+      "lossless": true
+    }
+  },
+  "quality_min": {
+    "webp": 50,
+    "jpeg": 55,
+    "avif": 30
+  }
+}

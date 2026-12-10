@@ -1,0 +1,5 @@
+Pillow>=11.2      # AVIF встроен начиная с 11.2
+PySide6>=6.6      # окно
+py7zr>=0.21       # 7z без установленного 7-Zip
+openpyxl>=3.1     # таблица артикулов из Excel
+pillow-heif>=0.18 # необязательно: HEIC/HEIF с iPhone

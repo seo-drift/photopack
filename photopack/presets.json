@@ -1,0 +1,88 @@
+{
+  "quality_levels": {
+    "light":    {"webp": 70, "jpeg": 74, "avif": 45, "target": 33},
+    "economy":  {"webp": 75, "jpeg": 78, "avif": 50, "target": 34.5},
+    "balance":  {"webp": 80, "jpeg": 82, "avif": 55, "target": 36},
+    "high":     {"webp": 84, "jpeg": 86, "avif": 62, "target": 38},
+    "quality":  {"webp": 88, "jpeg": 90, "avif": 68, "target": 40},
+    "lossless": {"webp": 95, "jpeg": 95, "avif": 90, "target": 42, "lossless": true}
+  },
+  "quality_min": {"webp": 50, "jpeg": 55, "avif": 30},
+
+  "profiles": {
+    "site": {
+      "title": "Сайт: каталог и карточка товара",
+      "mode": "smart",
+      "description": "Набор ширин под srcset для мобильных и ПК: каталог, страница товара, миниатюры, зум, соцсети.",
+      "layout": "by_product",
+      "naming": "{name}_{variant}_{w}",
+      "url_prefix": "/images/products/",
+      "variants": [
+        {"key": "catalog", "title": "каталог", "widths": [320, 480, 640, 960], "aspect": "1:1", "fit": "contain", "padding": 0.0, "background": "#ffffff", "trim": false, "formats": ["webp"], "max_kb": 90, "sharpen": "strong",
+         "usage": "Карточка товара в списке: каталог, категория, поиск. Квадрат на белом фоне, товар по центру.",
+         "sizes": "(max-width: 767px) 50vw, (max-width: 1199px) 33vw, 300px"},
+        {"key": "product", "watermark": true, "title": "товар", "widths": [640, 960, 1280, 1600], "aspect": null, "fit": "none", "trim": false, "formats": ["webp", "jpeg"], "max_kb": 150, "sharpen": true,
+         "usage": "Главное фото и галерея на странице товара. Пропорции исходника.",
+         "sizes": "(max-width: 767px) 100vw, 50vw"},
+        {"key": "thumb", "title": "миниатюры", "widths": [120, 240], "aspect": "1:1", "fit": "contain", "padding": 0.0, "background": "#ffffff", "trim": false, "formats": ["webp"], "max_kb": 15, "sharpen": true,
+         "usage": "Маленькие превью под главным фото — переключатель галереи.",
+         "sizes": "80px"},
+        {"key": "zoom", "watermark": true, "title": "зум", "widths": [2000], "aspect": null, "fit": "none", "trim": false, "formats": ["webp", "jpeg"], "max_kb": 400, "sharpen": false,
+         "usage": "Увеличение по клику и полноэкранный просмотр."},
+        {"key": "og", "title": "соцсети", "widths": [1200], "aspect": "1200:630", "fit": "contain", "padding": 0.0, "background": "#ffffff", "trim": false, "formats": ["jpeg"], "max_kb": 200, "sharpen": true,
+         "usage": "Превью ссылки в соцсетях и мессенджерах (og:image), 1200×630."}
+      ]
+    },
+
+    "site_fast": {
+      "title": "Сайт: максимум скорости",
+      "mode": "smart",
+      "description": "Как «Сайт», но только WebP и без зума — самый быстрый вариант.",
+      "layout": "by_product",
+      "naming": "{name}_{variant}_{w}",
+      "url_prefix": "/images/products/",
+      "variants": [
+        {"key": "catalog", "title": "каталог", "widths": [320, 480, 640, 960], "aspect": "1:1", "fit": "contain", "padding": 0.0, "background": "#ffffff", "trim": false, "formats": ["webp"], "max_kb": 90, "sharpen": "strong",
+         "usage": "Карточка товара в списке: каталог, категория, поиск.", "sizes": "(max-width: 767px) 50vw, (max-width: 1199px) 33vw, 300px"},
+        {"key": "product", "watermark": true, "title": "товар", "widths": [640, 960, 1280, 1600], "aspect": null, "fit": "none", "trim": false, "formats": ["webp"], "max_kb": 150, "sharpen": true,
+         "usage": "Главное фото и галерея на странице товара.", "sizes": "(max-width: 767px) 100vw, 50vw"},
+        {"key": "thumb", "title": "миниатюры", "widths": [120, 240], "aspect": "1:1", "fit": "contain", "padding": 0.0, "background": "#ffffff", "trim": false, "formats": ["webp"], "max_kb": 15, "sharpen": true,
+         "usage": "Маленькие превью под главным фото.", "sizes": "80px"}
+      ]
+    },
+
+    "marketplace": {
+      "title": "Маркетплейс (WB / Ozon), 3:4",
+      "description": "900×1200, белый фон, JPEG высокого качества. Сверьте требования площадки перед загрузкой.",
+      "layout": "by_product",
+      "naming": "{name}_{w}x{h}",
+      "level": "quality",
+      "variants": [
+        {"key": "marketplace", "title": "маркетплейс", "widths": [900], "aspect": "3:4", "fit": "contain", "padding": 0.0, "background": "#ffffff", "trim": false, "formats": ["jpeg"], "max_kb": null, "sharpen": true,
+         "usage": "Загрузка в карточку товара на маркетплейсе. Перед загрузкой сверьте актуальные требования площадки."}
+      ]
+    },
+
+    "compress": {
+      "title": "Только сжать (размер не меняю)",
+      "description": "Тот же размер и формат, меньше вес. Метаданные удаляются.",
+      "layout": "by_product",
+      "naming": "{name}",
+      "variants": [
+        {"key": "compressed", "title": "сжатые", "widths": [0], "aspect": null, "fit": "none", "trim": false, "formats": ["same"], "max_kb": null, "sharpen": false,
+         "usage": "Сжатые копии исходников того же размера и формата — можно загружать вместо оригиналов."}
+      ]
+    },
+
+    "cms_master": {
+      "title": "Один большой файл для CMS",
+      "description": "Если CMS сама режет картинки: один мастер 2000 px в WebP и JPEG.",
+      "layout": "by_product",
+      "naming": "{name}",
+      "variants": [
+        {"key": "master", "watermark": true, "title": "мастер", "widths": [2000], "aspect": null, "fit": "none", "trim": false, "formats": ["webp", "jpeg"], "max_kb": 500, "sharpen": false,
+         "usage": "Один большой файл на фото — загрузите его в CMS, она сама нарежет нужные размеры. Если CMS не принимает WebP, берите JPEG."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Код для сайта · PhotoPack</title>
+<style>
+:root { --bg:#f5f6f8; --card:#fff; --text:#1d2330; --muted:#687083; --line:#e1e4ea; --accent:#2f6fed; --warn:#b45309; --err:#b91c1c; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14171c; --card:#1d2129; --text:#e6e8ec; --muted:#9aa3b2; --line:#2c323d; --accent:#6d9bff; --warn:#f0a35b; --err:#f87171; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:24px 16px 60px; }
+h1 { font-size:24px; margin:0 0 4px; } h2 { font-size:18px; margin:28px 0 10px; }
+.muted { color:var(--muted); } .warn { color:var(--warn); } .err { color:var(--err); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:10px 0; }
+.note { background:var(--card); border-left:4px solid var(--accent); padding:10px 14px; border-radius:6px; margin:14px 0; }
+pre { margin:8px 0 0; padding:12px; background:var(--bg); border:1px solid var(--line); border-radius:8px; overflow-x:auto; font:12.5px/1.45 Consolas,monospace; white-space:pre; }
+button { font:inherit; font-size:13px; border:1px solid var(--line); background:var(--card); color:var(--text); border-radius:6px; padding:4px 10px; cursor:pointer; }
+button:hover { border-color:var(--accent); }
+details summary { cursor:pointer; padding:4px 0; }
+.photo { display:flex; gap:14px; align-items:flex-start; }
+.photo img.prev { width:96px; height:96px; object-fit:contain; background:#fff; border:1px solid var(--line); border-radius:6px; flex:none; }
+.photo .body { min-width:0; flex:1; }
+table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; font-size:14px; }
+th { color:var(--muted); font-weight:600; font-size:13px; }
+td img { width:56px; height:56px; object-fit:contain; background:#fff; border-radius:4px; }
+.wrap { overflow-x:auto; }
+.big { font-size:20px; }
+@media (max-width:640px) { .photo { flex-direction:column; } }
+</style></head><body><main>
+<h1>HTML-код для сайта</h1>
+<div class="muted">Профиль: Сайт: каталог и карточка товара · 11.12.2026 01:55</div>
+<div class="note">
+<b>Для программиста.</b> Под каждое фото — готовая разметка <code>&lt;picture&gt;</code> с <code>srcset</code> и <code>sizes</code>:
+браузер сам выберет размер под экран (телефон, планшет, ПК) и лучший формат (AVIF → WebP → JPEG).<br>
+1. Загрузите эту папку на сервер. 2. Замените в коде <code>/images/products/</code> на путь, куда её загрузили.
+3. Проверьте <code>sizes</code> под вашу вёрстку и заполните <code>alt</code> (сейчас там название папки товара).<br>
+Главное фото товара помечено <code>fetchpriority="high"</code> (быстрее LCP), остальные — <code>loading="lazy"</code>.
+</div>
+<h2>Горшок с растением</h2><div class="card photo"><img class="prev" src="gorshok-s-rasteniem/thumb/gorshok-s-rasteniem-1_thumb_240.webp" alt=""><div class="body"><div>gorshok-s-rasteniem-1<span class="muted"> · demo/Горшок с растением/1.jpg</span> · <b>главное фото</b></div><details open><summary><b>каталог</b> <span class="muted">— Карточка товара в списке: каталог, категория, поиск. Квадрат на белом фоне, товар по центру.</span></summary><button onclick="copyText(this,'c1')">Скопировать</button><pre id="c1">&lt;img src=&quot;/images/products/gorshok-s-rasteniem/catalog/gorshok-s-rasteniem-1_catalog_480.webp&quot;
+     srcset=&quot;/images/products/gorshok-s-rasteniem/catalog/gorshok-s-rasteniem-1_catalog_320.webp 320w, /images/products/gorshok-s-rasteniem/catalog/gorshok-s-rasteniem-1_catalog_480.webp 480w, /images/products/gorshok-s-rasteniem/catalog/gorshok-s-rasteniem-1_catalog_640.webp 640w, /images/products/gorshok-s-rasteniem/catalog/gorshok-s-rasteniem-1_catalog_960.webp 960w&quot;
+     sizes=&quot;(max-width: 767px) 50vw, (max-width: 1199px) 33vw, 300px&quot;
+     width=&quot;960&quot; height=&quot;960&quot; alt=&quot;Горшок с растением&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</pre></details><details open><summary><b>товар</b> <span class="muted">— Главное фото и галерея на странице товара. Пропорции исходника.</span></summary><button onclick="copyText(this,'c2')">Скопировать</button><pre id="c2">&lt;picture&gt;
+  &lt;source type=&quot;image/webp&quot;
+          srcset=&quot;/images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_640.webp 640w, /images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_960.webp 960w, /images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_1280.webp 1280w, /images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_1600.webp 1600w&quot;
+          sizes=&quot;(max-width: 767px) 100vw, 50vw&quot;&gt;
+  &lt;img src=&quot;/images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_960.jpg&quot;
+       srcset=&quot;/images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_640.jpg 640w, /images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_960.jpg 960w, /images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_1280.jpg 1280w, /images/products/gorshok-s-rasteniem/product/gorshok-s-rasteniem-1_product_1600.jpg 1600w&quot;
+       sizes=&quot;(max-width: 767px) 100vw, 50vw&quot;
+       width=&quot;1600&quot; height=&quot;1600&quot; alt=&quot;Горшок с растением&quot; fetchpriority=&quot;high&quot; decoding=&quot;async&quot;&gt;
+&lt;/picture&gt;</pre></details><details><summary><b>миниатюры</b> <span class="muted">— Маленькие превью под главным фото — переключатель галереи.</span></summary><button onclick="copyText(this,'c3')">Скопировать</button><pre id="c3">&lt;img src=&quot;/images/products/gorshok-s-rasteniem/thumb/gorshok-s-rasteniem-1_thumb_120.webp&quot;
+     srcset=&quot;/images/products/gorshok-s-rasteniem/thumb/gorshok-s-rasteniem-1_thumb_120.webp 120w, /images/products/gorshok-s-rasteniem/thumb/gorshok-s-rasteniem-1_thumb_240.webp 240w&quot;
+     sizes=&quot;80px&quot;
+     width=&quot;240&quot; height=&quot;240&quot; alt=&quot;Горшок с растением&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</pre></details><details><summary><b>зум</b> <span class="muted">— Увеличение по клику и полноэкранный просмотр.</span></summary><button onclick="copyText(this,'c4')">Скопировать</button><pre id="c4">&lt;a href=&quot;/images/products/gorshok-s-rasteniem/zoom/gorshok-s-rasteniem-1_zoom_2000.webp&quot; data-zoom&gt;…&lt;/a&gt;</pre></details><details><summary><b>соцсети</b> <span class="muted">— Превью ссылки в соцсетях и мессенджерах (og:image), 1200×630.</span></summary><button onclick="copyText(this,'c5')">Скопировать</button><pre id="c5">&lt;meta property=&quot;og:image&quot; content=&quot;https://ВАШ-САЙТ/images/products/gorshok-s-rasteniem/og/gorshok-s-rasteniem-1_og_1200.jpg&quot;&gt;
+&lt;meta property=&quot;og:image:width&quot; content=&quot;1200&quot;&gt;
+&lt;meta property=&quot;og:image:height&quot; content=&quot;630&quot;&gt;</pre></details></div></div><h2>Кружка керамическая</h2><div class="card photo"><img class="prev" src="kruzhka-keramicheskaya/thumb/kruzhka-keramicheskaya-1_thumb_240.webp" alt=""><div class="body"><div>kruzhka-keramicheskaya-1<span class="muted"> · demo/Кружка керамическая/1.jpg</span> · <b>главное фото</b></div><details open><summary><b>каталог</b> <span class="muted">— Карточка товара в списке: каталог, категория, поиск. Квадрат на белом фоне, товар по центру.</span></summary><button onclick="copyText(this,'c6')">Скопировать</button><pre id="c6">&lt;img src=&quot;/images/products/kruzhka-keramicheskaya/catalog/kruzhka-keramicheskaya-1_catalog_480.webp&quot;
+     srcset=&quot;/images/products/kruzhka-keramicheskaya/catalog/kruzhka-keramicheskaya-1_catalog_320.webp 320w, /images/products/kruzhka-keramicheskaya/catalog/kruzhka-keramicheskaya-1_catalog_480.webp 480w, /images/products/kruzhka-keramicheskaya/catalog/kruzhka-keramicheskaya-1_catalog_640.webp 640w, /images/products/kruzhka-keramicheskaya/catalog/kruzhka-keramicheskaya-1_catalog_960.webp 960w&quot;
+     sizes=&quot;(max-width: 767px) 50vw, (max-width: 1199px) 33vw, 300px&quot;
+     width=&quot;960&quot; height=&quot;960&quot; alt=&quot;Кружка керамическая&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</pre></details><details open><summary><b>товар</b> <span class="muted">— Главное фото и галерея на странице товара. Пропорции исходника.</span></summary><button onclick="copyText(this,'c7')">Скопировать</button><pre id="c7">&lt;picture&gt;
+  &lt;source type=&quot;image/webp&quot;
+          srcset=&quot;/images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_640.webp 640w, /images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_960.webp 960w, /images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_1280.webp 1280w, /images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_1600.webp 1600w&quot;
+          sizes=&quot;(max-width: 767px) 100vw, 50vw&quot;&gt;
+  &lt;img src=&quot;/images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_960.jpg&quot;
+       srcset=&quot;/images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_640.jpg 640w, /images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_960.jpg 960w, /images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_1280.jpg 1280w, /images/products/kruzhka-keramicheskaya/product/kruzhka-keramicheskaya-1_product_1600.jpg 1600w&quot;
+       sizes=&quot;(max-width: 767px) 100vw, 50vw&quot;
+       width=&quot;1600&quot; height=&quot;1600&quot; alt=&quot;Кружка керамическая&quot; fetchpriority=&quot;high&quot; decoding=&quot;async&quot;&gt;
+&lt;/picture&gt;</pre></details><details><summary><b>миниатюры</b> <span class="muted">— Маленькие превью под главным фото — переключатель галереи.</span></summary><button onclick="copyText(this,'c8')">Скопировать</button><pre id="c8">&lt;img src=&quot;/images/products/kruzhka-keramicheskaya/thumb/kruzhka-keramicheskaya-1_thumb_120.webp&quot;
+     srcset=&quot;/images/products/kruzhka-keramicheskaya/thumb/kruzhka-keramicheskaya-1_thumb_120.webp 120w, /images/products/kruzhka-keramicheskaya/thumb/kruzhka-keramicheskaya-1_thumb_240.webp 240w&quot;
+     sizes=&quot;80px&quot;
+     width=&quot;240&quot; height=&quot;240&quot; alt=&quot;Кружка керамическая&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</pre></details><details><summary><b>зум</b> <span class="muted">— Увеличение по клику и полноэкранный просмотр.</span></summary><button onclick="copyText(this,'c9')">Скопировать</button><pre id="c9">&lt;a href=&quot;/images/products/kruzhka-keramicheskaya/zoom/kruzhka-keramicheskaya-1_zoom_2000.webp&quot; data-zoom&gt;…&lt;/a&gt;</pre></details><details><summary><b>соцсети</b> <span class="muted">— Превью ссылки в соцсетях и мессенджерах (og:image), 1200×630.</span></summary><button onclick="copyText(this,'c10')">Скопировать</button><pre id="c10">&lt;meta property=&quot;og:image&quot; content=&quot;https://ВАШ-САЙТ/images/products/kruzhka-keramicheskaya/og/kruzhka-keramicheskaya-1_og_1200.jpg&quot;&gt;
+&lt;meta property=&quot;og:image:width&quot; content=&quot;1200&quot;&gt;
+&lt;meta property=&quot;og:image:height&quot; content=&quot;630&quot;&gt;</pre></details></div></div><h2>Лампа настольная</h2><div class="card photo"><img class="prev" src="lampa-nastolnaya/thumb/lampa-nastolnaya-1_thumb_240.webp" alt=""><div class="body"><div>lampa-nastolnaya-1<span class="muted"> · demo/Лампа настольная/1.jpg</span> · <b>главное фото</b></div><details open><summary><b>каталог</b> <span class="muted">— Карточка товара в списке: каталог, категория, поиск. Квадрат на белом фоне, товар по центру.</span></summary><button onclick="copyText(this,'c11')">Скопировать</button><pre id="c11">&lt;img src=&quot;/images/products/lampa-nastolnaya/catalog/lampa-nastolnaya-1_catalog_480.webp&quot;
+     srcset=&quot;/images/products/lampa-nastolnaya/catalog/lampa-nastolnaya-1_catalog_320.webp 320w, /images/products/lampa-nastolnaya/catalog/lampa-nastolnaya-1_catalog_480.webp 480w, /images/products/lampa-nastolnaya/catalog/lampa-nastolnaya-1_catalog_640.webp 640w, /images/products/lampa-nastolnaya/catalog/lampa-nastolnaya-1_catalog_960.webp 960w&quot;
+     sizes=&quot;(max-width: 767px) 50vw, (max-width: 1199px) 33vw, 300px&quot;
+     width=&quot;960&quot; height=&quot;960&quot; alt=&quot;Лампа настольная&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</pre></details><details open><summary><b>товар</b> <span class="muted">— Главное фото и галерея на странице товара. Пропорции исходника.</span></summary><button onclick="copyText(this,'c12')">Скопировать</button><pre id="c12">&lt;picture&gt;
+  &lt;source type=&quot;image/webp&quot;
+          srcset=&quot;/images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_640.webp 640w, /images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_960.webp 960w, /images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_1280.webp 1280w, /images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_1600.webp 1600w&quot;
+          sizes=&quot;(max-width: 767px) 100vw, 50vw&quot;&gt;
+  &lt;img src=&quot;/images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_960.jpg&quot;
+       srcset=&quot;/images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_640.jpg 640w, /images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_960.jpg 960w, /images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_1280.jpg 1280w, /images/products/lampa-nastolnaya/product/lampa-nastolnaya-1_product_1600.jpg 1600w&quot;
+       sizes=&quot;(max-width: 767px) 100vw, 50vw&quot;
+       width=&quot;1600&quot; height=&quot;1600&quot; alt=&quot;Лампа настольная&quot; fetchpriority=&quot;high&quot; decoding=&quot;async&quot;&gt;
+&lt;/picture&gt;</pre></details><details><summary><b>миниатюры</b> <span class="muted">— Маленькие превью под главным фото — переключатель галереи.</span></summary><button onclick="copyText(this,'c13')">Скопировать</button><pre id="c13">&lt;img src=&quot;/images/products/lampa-nastolnaya/thumb/lampa-nastolnaya-1_thumb_120.webp&quot;
+     srcset=&quot;/images/products/lampa-nastolnaya/thumb/lampa-nastolnaya-1_thumb_120.webp 120w, /images/products/lampa-nastolnaya/thumb/lampa-nastolnaya-1_thumb_240.webp 240w&quot;
+     sizes=&quot;80px&quot;
+     width=&quot;240&quot; height=&quot;240&quot; alt=&quot;Лампа настольная&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;</pre></details><details><summary><b>зум</b> <span class="muted">— Увеличение по клику и полноэкранный просмотр.</span></summary><button onclick="copyText(this,'c14')">Скопировать</button><pre id="c14">&lt;a href=&quot;/images/products/lampa-nastolnaya/zoom/lampa-nastolnaya-1_zoom_2000.webp&quot; data-zoom&gt;…&lt;/a&gt;</pre></details><details><summary><b>соцсети</b> <span class="muted">— Превью ссылки в соцсетях и мессенджерах (og:image), 1200×630.</span></summary><button onclick="copyText(this,'c15')">Скопировать</button><pre id="c15">&lt;meta property=&quot;og:image&quot; content=&quot;https://ВАШ-САЙТ/images/products/lampa-nastolnaya/og/lampa-nastolnaya-1_og_1200.jpg&quot;&gt;
+&lt;meta property=&quot;og:image:width&quot; content=&quot;1200&quot;&gt;
+&lt;meta property=&quot;og:image:height&quot; content=&quot;630&quot;&gt;</pre></details></div></div>
+</main><script>
+function copyText(btn, id) {
+  const t = document.getElementById(id).innerText;
+  const done = () => { const o = btn.textContent; btn.textContent = 'Скопировано ✔'; setTimeout(() => btn.textContent = o, 1500); };
+  if (navigator.clipboard) { navigator.clipboard.writeText(t).then(done).catch(() => fallback(t, done)); } else { fallback(t, done); }
+}
+function fallback(t, done) { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select();
+  try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+</script></body></html>

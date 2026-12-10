@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+dist/
+.photopack_cache.json
+.venv/
+Thumbs.db
